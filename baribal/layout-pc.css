@@ -7,13 +7,16 @@ html[data-desktop-scale] body {
   width:1440px;
   zoom:var(--desktop-scale);
 }
-.pereval .mast .header-action {
+.pereval .menu-bar .mast .header-action {
   flex:none;
-  min-height:54px;
-  padding:0 26px;
-  border-radius:8px;
-  clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%);
-  font-size:18px;
+  min-height:47px;
+  padding:0 20px 0 17px;
+  font-size:16px;
   font-weight:700;
   letter-spacing:-.02em;
+  color:#fff;
+  background:linear-gradient(115deg,#66696c,#4e5154);
+}
+.pereval .menu-bar .mast .header-action:hover {
+  background:linear-gradient(115deg,#73767a,#595c60);
 }
