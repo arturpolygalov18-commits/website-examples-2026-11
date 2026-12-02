@@ -4,8 +4,6 @@
   --pine: linear-gradient(108deg,#11251e,#183e30 56%,#245340);
   --field:#36383b;
   --field-hover:#45484b;
-  --hot:#ed5219;
-  --lit:#fe6529;
   --small-orange:#b33a10;
   --small-lit:#c14213;
 }
@@ -31,10 +29,8 @@ html:has(.menu-bar) { --menu-height:clamp(74px,calc(var(--layout-vw, 1vw) * 5.75
 .pereval .card-awning { background:linear-gradient(115deg,#1d1f20,#292d2f 65%,#33373a) }
 .pereval .card-chest { background:linear-gradient(115deg,#191b1d,#2e3033 74%,#36383a) }
 .pereval :is(.action,.pick,.request-buttons .back,.attach label) { position:relative; isolation:isolate; overflow:hidden; transition:background-color .2s,box-shadow .2s }
-.pereval :is(.mast .header-action,.advance,.price-switch,.card .pick,.card .pick[aria-pressed=true],.request-buttons .back,.attach label) { background:var(--small-orange); color:white; }
-.pereval :is(.mast .header-action,.advance,.price-switch,.card .pick,.card .pick[aria-pressed=true],.request-buttons .back,.attach label):hover { background:var(--small-lit); color:white; }
-.pereval .hero-action { background:var(--hot); color:white; }
-.pereval .hero-action:hover { background:var(--lit); color:white; }
+.pereval :is(.hero-action,.advance,.price-switch,.card .pick,.card .pick[aria-pressed=true],.request-buttons .back,.attach label) { background:var(--small-orange); color:white; }
+.pereval :is(.hero-action,.advance,.price-switch,.card .pick,.card .pick[aria-pressed=true],.request-buttons .back,.attach label):hover { background:var(--small-lit); color:white; }
 .pereval .request-buttons .back { min-height:50px; border-radius:5px; padding:10px 20px; font-size:16px; }
 .pereval :is(.action,.pick,.back,.attach label)::after {
   content:''; pointer-events:none; position:absolute; inset:0;

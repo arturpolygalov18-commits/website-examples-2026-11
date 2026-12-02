@@ -9,14 +9,16 @@ html[data-desktop-scale] body {
 }
 .pereval .menu-bar .mast .header-action {
   flex:none;
-  min-height:47px;
-  padding:0 20px 0 17px;
+  min-height:44px;
+  padding:0 16px;
+  border-radius:7px;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%);
   font-size:16px;
-  font-weight:700;
+  font-weight:650;
   letter-spacing:-.02em;
   color:#fff;
-  background:linear-gradient(115deg,#66696c,#4e5154);
+  background:#414549;
 }
 .pereval .menu-bar .mast .header-action:hover {
-  background:linear-gradient(115deg,#73767a,#595c60);
+  background:#53575b;
 }
