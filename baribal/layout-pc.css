@@ -1,0 +1,19 @@
+/* Approved desktop composition, measured at 1440 CSS pixels. */
+html[data-desktop-scale] {
+  --layout-vw:14.4px;
+  scroll-padding-top:calc((var(--menu-height) + 12px) * var(--desktop-scale));
+}
+html[data-desktop-scale] body {
+  width:1440px;
+  zoom:var(--desktop-scale);
+}
+.pereval .mast .header-action {
+  flex:none;
+  min-height:44px;
+  padding:0 20px;
+  border-radius:8px;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%);
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:-.02em;
+}

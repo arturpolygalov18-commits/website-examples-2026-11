@@ -1,14 +1,14 @@
 /* Refinements for the selected desktop composition. */
-.pereval { --edge:clamp(24px,2.1vw,38px); }
+.pereval { --edge:clamp(24px,calc(var(--layout-vw, 1vw) * 2.1),38px); }
 .pereval h1,.pereval h2,.pereval h3 { letter-spacing:-.043em }
 .pereval .scene-copy h1 { letter-spacing:-.063em }
 .pereval nav a:hover,.pereval .tel:hover { color:#164e3b; text-decoration:none }
-.pereval .equipment { padding:clamp(48px,4.4vw,82px) 0 }
-.pereval .cards { gap:clamp(16px,1.3vw,24px) }
-.pereval .section-title h2 { font-size:clamp(43px,4.1vw,74px) }
+.pereval .equipment { padding:clamp(48px,calc(var(--layout-vw, 1vw) * 4.4),82px) 0 }
+.pereval .cards { gap:clamp(16px,calc(var(--layout-vw, 1vw) * 1.3),24px) }
+.pereval .section-title h2 { font-size:clamp(43px,calc(var(--layout-vw, 1vw) * 4.1),74px) }
 .pereval .card { padding:var(--edge) }
-.pereval .card p { font-size:clamp(16px,1.14vw,20px); line-height:1.43 }
-.pereval .card:nth-child(-n+3) { min-height:clamp(375px,29.3vw,520px) }
+.pereval .card p { font-size:clamp(16px,calc(var(--layout-vw, 1vw) * 1.14),20px); line-height:1.43 }
+.pereval .card:nth-child(-n+3) { min-height:clamp(375px,calc(var(--layout-vw, 1vw) * 29.3),520px) }
 .pereval .card:nth-child(-n+3) .card-copy { display:grid; grid-template-rows:auto minmax(3.2em,auto) auto; align-items:start; justify-items:start; gap:9px }
 .pereval .card:nth-child(-n+3) p { margin:0 }
 .pereval .base-note { align-self:center; font-size:15px }
@@ -20,13 +20,13 @@
 .pereval .card-awning .art { width:91%; height:51%; right:-1%; bottom:0 }
 .pereval .card-kitchen .art { width:86%; height:50%; right:-1%; bottom:0 }
 .pereval .card-heater .art,.pereval .card-chest .art { right:-1%; }
-.pereval .card-heater,.pereval .card-chest { min-height:clamp(240px,18vw,335px) }
+.pereval .card-heater,.pereval .card-chest { min-height:clamp(240px,calc(var(--layout-vw, 1vw) * 18),335px) }
 .pereval .order { padding:0; gap:0; overflow:hidden; background:#edf2ef; grid-template-columns:1.07fr 1fr; align-items:stretch }
-.pereval .order-intro { padding:clamp(32px,3vw,57px); position:relative; isolation:isolate; overflow:hidden; color:white; background:radial-gradient(at 85% 99%,#427963,#144335 72%); min-height:clamp(385px,29vw,515px); }
-.pereval .order-intro h2 { font-size:clamp(42px,4.15vw,75px); }
+.pereval .order-intro { padding:clamp(32px,calc(var(--layout-vw, 1vw) * 3),57px); position:relative; isolation:isolate; overflow:hidden; color:white; background:radial-gradient(at 85% 99%,#427963,#144335 72%); min-height:clamp(385px,calc(var(--layout-vw, 1vw) * 29),515px); }
+.pereval .order-intro h2 { font-size:clamp(42px,calc(var(--layout-vw, 1vw) * 4.15),75px); }
 .pereval .order-intro p { width:52%; max-width:32ch; margin-top:17px }
 .order-module { position:absolute; width:45%; height:66%; object-fit:contain; object-position:right bottom; right:1.5%; bottom:1.5%; z-index:-1; }
-.pereval .order form { padding:clamp(28px,3vw,55px); }
+.pereval .order form { padding:clamp(28px,calc(var(--layout-vw, 1vw) * 3),55px); }
 .pereval .order input { border:0; border-radius:8px; background:#dce7e1; }
 .pereval .order input::placeholder { opacity:1 }
 .pereval .order h3 { margin:23px 0 0; font-size:20px; letter-spacing:-.02em }

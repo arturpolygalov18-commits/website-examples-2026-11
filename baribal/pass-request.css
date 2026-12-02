@@ -11,10 +11,10 @@
 .inquiry .step-nav li[aria-current] span { background:var(--button-green); color:#fff }
 .inquiry-grid { grid-template-columns:minmax(0,1.9fr) minmax(0,1fr); align-items:stretch; gap:16px }
 .inquiry-fields,.request-files,.request-detail { background:var(--card-gray); border-radius:18px }
-.inquiry-fields { padding:clamp(26px,2.6vw,48px) }
+.inquiry-fields { padding:clamp(26px,calc(var(--layout-vw, 1vw) * 2.6),48px) }
 .request-side { display:grid; grid-template-rows:1fr auto; gap:16px }
-.request-files,.request-detail { isolation:isolate; overflow:hidden; position:relative; padding:clamp(24px,2.15vw,40px); min-height:285px }
-.request-side h3 { font-size:clamp(24px,2vw,35px); letter-spacing:-.04em }
+.request-files,.request-detail { isolation:isolate; overflow:hidden; position:relative; padding:clamp(24px,calc(var(--layout-vw, 1vw) * 2.15),40px); min-height:285px }
+.request-side h3 { font-size:clamp(24px,calc(var(--layout-vw, 1vw) * 2),35px); letter-spacing:-.04em }
 .request-side p { margin:9px 0; line-height:1.4 }
 .request-files { padding-bottom:108px }
 .request-files small,.request-total small { display:block; font-size:13px }
@@ -22,8 +22,8 @@
 .side-art { position:absolute; z-index:-1; width:52%; height:119px; right:-2%; bottom:-3%; object-fit:contain; object-position:right bottom }
 .request-detail .side-art { width:52%; height:43%; }
 .request-total { width:51%; padding-top:8px }
-.request-total strong { font-size:clamp(23px,2.1vw,39px); white-space:nowrap; line-height:1.1; }
-.request-actions { background:linear-gradient(115deg,#143d30,#20533f); color:white; padding:clamp(23px,2vw,36px); border-radius:16px }
+.request-total strong { font-size:clamp(23px,calc(var(--layout-vw, 1vw) * 2.1),39px); white-space:nowrap; line-height:1.1; }
+.request-actions { background:linear-gradient(115deg,#143d30,#20533f); color:white; padding:clamp(23px,calc(var(--layout-vw, 1vw) * 2),36px); border-radius:16px }
 .request-actions .action-hint { margin:0 0 16px }
 .request-buttons { display:flex; align-items:center; gap:18px }
 .request-buttons .back { background:transparent; color:#fff; font-weight:650; padding:12px 4px; font-size:16px }

@@ -5,18 +5,18 @@
 .pereval .header-action:hover,.pereval .card-awning .pick:hover,.pereval .card-heater .pick:hover,.pereval .next:hover,.pereval .step-actions button:last-child:hover { background:var(--hover-green) }
 .price-note { margin:-4px 0 20px; font-size:15px }
 .price-note a { font-weight:700; margin-left:12px }
-.card-price { font-weight:700; font-size:clamp(16px,1.3vw,24px); white-space:nowrap; margin-left:12px }
+.card-price { font-weight:700; font-size:clamp(16px,calc(var(--layout-vw, 1vw) * 1.3),24px); white-space:nowrap; margin-left:12px }
 .card-actions { display:flex; align-items:center; flex-wrap:wrap; gap:4px }
 .step-nav { display:flex; gap:26px; padding:0; margin:0 0 18px; list-style:none; align-items:center }
 .step-nav li { font-size:16px; display:flex; align-items:center; gap:8px }
 .step-nav li[aria-current] { font-weight:700 }
 .step-nav span { font-size:13px; font-variant-numeric:tabular-nums; background:var(--card-gray); border-radius:7px; padding:4px 7px }
 .step-nav li[aria-current] span { background:var(--button-green); color:white }
-.inquiry-grid { display:grid; grid-template-columns:1fr 1.06fr; gap:clamp(16px,1.3vw,24px) }
-.inquiry-fields,.quote { padding:clamp(28px,2.7vw,50px); border-radius:19px }
+.inquiry-grid { display:grid; grid-template-columns:1fr 1.06fr; gap:clamp(16px,calc(var(--layout-vw, 1vw) * 1.3),24px) }
+.inquiry-fields,.quote { padding:clamp(28px,calc(var(--layout-vw, 1vw) * 2.7),50px); border-radius:19px }
 .inquiry-fields { background:var(--card-gray) }
 .inquiry fieldset { margin:0; padding:0; border:0; min-width:0 }
-.step-panel > legend,.quote h3 { line-height:1.15; font-weight:700; font-size:clamp(26px,2.25vw,40px); letter-spacing:-.04em; margin:0 0 18px }
+.step-panel > legend,.quote h3 { line-height:1.15; font-weight:700; font-size:clamp(26px,calc(var(--layout-vw, 1vw) * 2.25),40px); letter-spacing:-.04em; margin:0 0 18px }
 .extra-options { margin:25px 0 20px!important }
 .extra-options legend,.input-label { font-weight:650; font-size:17px }
 .input-label:not([hidden]) { display:grid; gap:8px; margin:16px 0 }
@@ -28,16 +28,16 @@
 .step-panel > small,.quote small { display:block; margin-top:7px; font-size:13px }
 .quote { display:flex; flex-direction:column; position:relative; isolation:isolate; overflow:hidden; background:linear-gradient(115deg,#24272a,#44484b); color:white; min-height:370px }
 .quote h3 { margin-bottom:8px }
-.quote-base,.quote-items { max-width:88%; font-size:clamp(15px,1.2vw,20px) }
+.quote-base,.quote-items { max-width:88%; font-size:clamp(15px,calc(var(--layout-vw, 1vw) * 1.2),20px) }
 .quote-base { font-weight:700 }
 .quote-art { position:absolute; width:55%; height:58%; bottom:0; right:-1%; object-fit:contain; object-position:right bottom; z-index:-1 }
 .quote-total { margin-top:auto; padding-top:36px; width:47% }
-.quote-total strong { display:block; font-size:clamp(28px,2.65vw,49px); letter-spacing:-.045em; line-height:1.2; white-space:nowrap }
+.quote-total strong { display:block; font-size:clamp(28px,calc(var(--layout-vw, 1vw) * 2.65),49px); letter-spacing:-.045em; line-height:1.2; white-space:nowrap }
 
 /* Baribal actions use a single, even corner radius at every size. */
 .pereval :is(.action,.pick) { border-radius:8px }
 .inquiry { --field-gray:#d4d6d8; --rail-gray:#c7c9cb; --focus:#17513c }
-.inquiry .step-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; width:clamp(380px,34vw,580px); margin-bottom:16px }
+.inquiry .step-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; width:clamp(380px,calc(var(--layout-vw, 1vw) * 34),580px); margin-bottom:16px }
 .inquiry .step-nav li { justify-content:center; min-height:40px; background:var(--card-gray); border-radius:7px; color:#000 }
 .inquiry .step-nav li[aria-current] { background:var(--button-green); color:#fff }
 .inquiry .step-nav span,.inquiry .step-nav li[aria-current] span { padding:0; color:inherit; background:transparent }
@@ -64,7 +64,7 @@
 }
 .inquiry .option-rows span {
   display:flex; align-items:center; gap:9px; height:100%; min-height:44px; padding:9px 13px;
-  background:var(--field-gray); color:#000; border-radius:7px; font-size:clamp(14px,1.05vw,18px);
+  background:var(--field-gray); color:#000; border-radius:7px; font-size:clamp(14px,calc(var(--layout-vw, 1vw) * 1.05),18px);
 }
 .inquiry .option-rows span::before { content:'+'; width:1em; flex:none; text-align:center }
 .inquiry .option-rows label:hover span { background:var(--rail-gray) }

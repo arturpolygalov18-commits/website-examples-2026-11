@@ -11,7 +11,7 @@ button { cursor:pointer; border:0 }
 .mast,main { width:min(1820px,96%); margin-inline:auto }
 .mast { display:flex; gap:30px; align-items:center; min-height:84px; padding:9px 0 }
 .mast img { width:114px; display:block }
-nav { display:flex; gap:28px; margin-left:3vw }
+nav { display:flex; gap:28px; margin-left:calc(var(--layout-vw, 1vw) * 3) }
 nav a,.tel { font-size:15px; font-weight:650 }
 .tel { margin-left:auto; white-space:nowrap }
 nav a:hover,.tel:hover { text-decoration:underline; text-underline-offset:5px }
@@ -20,13 +20,13 @@ nav a:hover,.tel:hover { text-decoration:underline; text-underline-offset:5px }
 .header-action { min-height:50px; background:var(--forest) }
 .header-action:hover { background:var(--ink) }
 a:focus-visible,button:focus-visible,input:focus-visible { outline:3px solid #129f60; outline-offset:4px }
-.hero { position:relative; isolation:isolate; overflow:hidden; min-height:clamp(480px,40.5vw,715px); border-radius:20px }
-.type { font-weight:650; font-size:clamp(16px,1.3vw,23px) }
+.hero { position:relative; isolation:isolate; overflow:hidden; min-height:clamp(480px,calc(var(--layout-vw, 1vw) * 40.5),715px); border-radius:20px }
+.type { font-weight:650; font-size:clamp(16px,calc(var(--layout-vw, 1vw) * 1.3),23px) }
 h1,h2,h3 { letter-spacing:-.06em; line-height:1.03 }
-h1 { font-size:clamp(98px,10.4vw,195px) }
-h2 { font-size:clamp(44px,4.35vw,80px) }
-.intro { font-size:clamp(18px,1.48vw,25px); letter-spacing:-.025em; line-height:1.35 }
-.scene-copy,.module-copy { position:relative; z-index:2; padding:clamp(44px,4.4vw,80px); width:fit-content }
+h1 { font-size:clamp(98px,calc(var(--layout-vw, 1vw) * 10.4),195px) }
+h2 { font-size:clamp(44px,calc(var(--layout-vw, 1vw) * 4.35),80px) }
+.intro { font-size:clamp(18px,calc(var(--layout-vw, 1vw) * 1.48),25px); letter-spacing:-.025em; line-height:1.35 }
+.scene-copy,.module-copy { position:relative; z-index:2; padding:clamp(44px,calc(var(--layout-vw, 1vw) * 4.4),80px); width:fit-content }
 .scene-copy .intro { margin:26px 0 }
 .scene-copy h1 { margin-left:-.055em; margin-top:12px }
 .pereval .hero { display:flex; align-items:center; color:#fff; background:#10251c }
@@ -35,29 +35,29 @@ h2 { font-size:clamp(44px,4.35vw,80px) }
 .landscape::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,rgba(0,0,0,.54),transparent 58%) }
 .hero-action { background:#fff; color:#000 }
 .hero-action:hover { background:var(--tint); color:#000 }
-.predmet .hero { background:#fff; min-height:clamp(530px,42vw,730px) }
+.predmet .hero { background:#fff; min-height:clamp(530px,calc(var(--layout-vw, 1vw) * 42),730px) }
 .studio-head,.studio-copy { position:absolute; left:3.1%; z-index:2 }
 .studio-head { top:5% }
-.studio-head h1 { font-size:clamp(120px,13.3vw,245px); line-height:1.02; margin-left:-.055em }
+.studio-head h1 { font-size:clamp(120px,calc(var(--layout-vw, 1vw) * 13.3),245px); line-height:1.02; margin-left:-.055em }
 .studio-copy { bottom:7% }
 .studio-copy .action,.module-copy .action { margin-top:24px }
 .studio-window { position:absolute; z-index:-1; right:0; bottom:0; width:54%; height:92%; background:linear-gradient(145deg,#dae6de,#92ac9f); border-radius:44% 17px 17px 17px }
 .studio-truck { position:absolute; width:61%; height:79%; object-fit:contain; right:0; bottom:0; filter:drop-shadow(0 13px 10px rgba(0,0,0,.16)); animation:park 1.65s var(--ease) both }
 .modul .hero { display:flex; align-items:center; background:radial-gradient(ellipse at 82% 55%,#427262,#173f33 51%,#0d2f25); color:#fff }
-.module-copy h1 { font-size:clamp(60px,6.3vw,114px); margin:18px 0 24px }
+.module-copy h1 { font-size:clamp(60px,calc(var(--layout-vw, 1vw) * 6.3),114px); margin:18px 0 24px }
 .parts-stage { position:absolute; right:1.5%; width:49%; height:93%; inset-block-end:3%; }
 .part { position:absolute; object-fit:contain; filter:drop-shadow(0 12px 10px rgba(0,0,0,.18)) }
 .main-part { width:66%; height:80%; top:17%; left:4%; z-index:2; animation:mount 6s ease-in-out infinite alternate }
 .awning { right:0; width:44%; height:47%; top:0; animation:fan 6s ease-in-out infinite alternate }
 .kitchen { right:0; bottom:0; width:42%; height:37%; z-index:3; animation:slide 6s ease-in-out infinite alternate }
-.equipment { padding:clamp(54px,5.4vw,100px) 0 }
+.equipment { padding:clamp(54px,calc(var(--layout-vw, 1vw) * 5.4),100px) 0 }
 .section-title { display:flex; align-items:center; justify-content:space-between; gap:30px; margin-bottom:30px }
-.cards { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:clamp(14px,1.5vw,27px) }
-.card { position:relative; isolation:isolate; overflow:hidden; grid-column:span 2; min-height:clamp(350px,27vw,465px); padding:clamp(25px,2.1vw,38px); border-radius:19px; background:#e9eeee }
+.cards { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:clamp(14px,calc(var(--layout-vw, 1vw) * 1.5),27px) }
+.card { position:relative; isolation:isolate; overflow:hidden; grid-column:span 2; min-height:clamp(350px,calc(var(--layout-vw, 1vw) * 27),465px); padding:clamp(25px,calc(var(--layout-vw, 1vw) * 2.1),38px); border-radius:19px; background:#e9eeee }
 .card-copy { position:relative; z-index:1; pointer-events:none }
 .card-copy button { pointer-events:auto }
-.card h3 { font-size:clamp(26px,2.45vw,44px) }
-.card p { margin:10px 0 14px; max-width:32ch; line-height:1.34; font-size:clamp(15px,1.18vw,21px) }
+.card h3 { font-size:clamp(26px,calc(var(--layout-vw, 1vw) * 2.45),44px) }
+.card p { margin:10px 0 14px; max-width:32ch; line-height:1.34; font-size:clamp(15px,calc(var(--layout-vw, 1vw) * 1.18),21px) }
 .base-note { font-size:14px; font-weight:650 }
 .pick { font-size:14px; min-height:38px; padding:9px 19px; border-radius:18px 4px 18px 4px }
 .pick[aria-pressed=true] { background:#fff; color:#000; box-shadow:inset 0 0 0 2px #111 }
@@ -68,28 +68,28 @@ h2 { font-size:clamp(44px,4.35vw,80px) }
 .card-kitchen .pick,.card-chest .pick { background:#fff; color:#000 }
 .card-kitchen .pick:hover,.card-chest .pick:hover { background:#d5e6db }
 .card-kitchen .pick[aria-pressed=true],.card-chest .pick[aria-pressed=true] { background:#c5e1d3 }
-.card-heater,.card-chest { grid-column:span 3; min-height:clamp(230px,18vw,315px) }
+.card-heater,.card-chest { grid-column:span 3; min-height:clamp(230px,calc(var(--layout-vw, 1vw) * 18),315px) }
 .card-heater { background:#e4e6e9 }
 .card-chest { background:linear-gradient(125deg,#112c24,#265340); color:#fff }
 .card-heater .card-copy,.card-chest .card-copy { width:54% }
 .card-heater .art,.card-chest .art { width:44%; height:85%; bottom:0; right:0 }
 .predmet .cards { grid-template-columns:repeat(12,minmax(0,1fr)) }
 .predmet .card { grid-column:span 4 }
-.predmet .card-berth,.predmet .card-kitchen { grid-column:span 6; min-height:clamp(295px,23vw,410px) }
+.predmet .card-berth,.predmet .card-kitchen { grid-column:span 6; min-height:clamp(295px,calc(var(--layout-vw, 1vw) * 23),410px) }
 .predmet .card-berth .card-copy,.predmet .card-kitchen .card-copy { width:48% }
 .predmet .card-berth .art,.predmet .card-kitchen .art { width:50%; height:83%; right:0 }
 .predmet .card-kitchen { grid-row:1; grid-column:7/span 6 }
-.predmet .card-heater,.predmet .card-chest { min-height:clamp(350px,27vw,465px) }
+.predmet .card-heater,.predmet .card-chest { min-height:clamp(350px,calc(var(--layout-vw, 1vw) * 27),465px) }
 .predmet .card-heater .card-copy,.predmet .card-chest .card-copy { width:100% }
 .predmet .card-heater .art,.predmet .card-chest .art { width:75%; height:49% }
 .modul .cards { grid-template-columns:1.15fr 1fr 1fr; }
 .modul .card { grid-column:auto }
 .modul .card-berth { grid-row:span 2 }
 .modul .card-berth .art { width:98%; height:62% }
-.modul .card:not(.card-berth) { min-height:clamp(245px,18.5vw,330px) }
+.modul .card:not(.card-berth) { min-height:clamp(245px,calc(var(--layout-vw, 1vw) * 18.5),330px) }
 .modul .card:not(.card-berth) .art { width:41%; height:60%; right:0; bottom:1% }
 .modul .card:not(.card-berth) .card-copy { width:68% }
-.order { display:grid; grid-template-columns:1fr 1fr; gap:8%; align-items:start; padding:4%; margin:0 0 4vw; background:#eef2f0; border-radius:20px }
+.order { display:grid; grid-template-columns:1fr 1fr; gap:8%; align-items:start; padding:4%; margin:0 0 calc(var(--layout-vw, 1vw) * 4); background:#eef2f0; border-radius:20px }
 .order p { max-width:43ch; margin-top:20px }
 .order form { align-self:center }
 .order label { display:block; font-size:18px; font-weight:650; margin-bottom:10px }
