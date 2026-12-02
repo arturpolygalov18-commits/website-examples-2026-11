@@ -1,0 +1,85 @@
+/* Baribal desktop palette. Forest is a surface colour; orange marks action or selection. */
+.pereval {
+  --coal: linear-gradient(115deg,#17191b 4%,#272a2d 57%,#353a3c);
+  --pine: linear-gradient(108deg,#11251e,#183e30 56%,#245340);
+  --field:#36383b;
+  --field-hover:#45484b;
+  --hot:#ed5219;
+  --lit:#fe6529;
+  --small-orange:#b33a10;
+  --small-lit:#c14213;
+}
+html:has(.menu-bar) { --menu-height:clamp(74px,5.75vw,94px); scroll-padding-top:calc(var(--menu-height) + 12px) }
+.menu-bar { position:sticky; z-index:8; top:0; background:transparent }
+.pereval main { position:relative; margin-top:12px }
+.pereval .mast {
+  min-height:0; height:var(--menu-height);
+  padding:0 clamp(20px,2.4vw,48px); gap:clamp(12px,1.9vw,36px);
+  color:#fff; border-radius:0 0 18px 18px;
+  background:linear-gradient(95deg,#17191a,#292c2e);
+}
+.mast img { width:clamp(94px,7.2vw,118px); filter:brightness(0) invert(1) }
+.pereval .mast nav { margin-left:clamp(0px,1.8vw,36px); gap:clamp(14px,2.15vw,42px) }
+.pereval .mast nav a,.pereval .mast .tel { font-size:clamp(15px,1.23vw,21px); color:#fff; white-space:nowrap }
+.pereval .mast nav a:hover,.pereval .mast .tel:hover { color:#fff; text-shadow:0 0 10px rgba(255,255,255,.55) }
+.pereval .mast .header-action { font-size:13px; padding:8px 17px; min-height:36px; }
+.pereval .pass-titles { top:8%; }
+.pereval .pass-foot { bottom:7% }
+.pereval .pass-titles h1 { font-size:16.5cqw }
+.pereval .card { color:white; background:var(--coal) }
+.pereval .card-heater { background:var(--pine) }
+.pereval .card-awning { background:linear-gradient(115deg,#1d1f20,#292d2f 65%,#33373a) }
+.pereval .card-chest { background:linear-gradient(115deg,#191b1d,#2e3033 74%,#36383a) }
+.pereval :is(.action,.pick,.request-buttons .back,.attach label) { position:relative; isolation:isolate; overflow:hidden; transition:background-color .2s,box-shadow .2s }
+.pereval :is(.mast .header-action,.advance,.price-switch,.card .pick,.card .pick[aria-pressed=true],.request-buttons .back,.attach label) { background:var(--small-orange); color:white; }
+.pereval :is(.mast .header-action,.advance,.price-switch,.card .pick,.card .pick[aria-pressed=true],.request-buttons .back,.attach label):hover { background:var(--small-lit); color:white; }
+.pereval .hero-action { background:var(--hot); color:white; }
+.pereval .hero-action:hover { background:var(--lit); color:white; }
+.pereval .request-buttons .back { min-height:50px; border-radius:5px; padding:10px 20px; font-size:16px; }
+.pereval :is(.action,.pick,.back,.attach label)::after {
+  content:''; pointer-events:none; position:absolute; inset:0;
+  background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.19) 49%,transparent 68%);
+  transform:translateX(-125%); opacity:0;
+}
+.pereval :is(.action,.pick,.back,.attach label):hover::after { animation:surface-light .58s ease-out; }
+@keyframes surface-light { 0% { opacity:0;transform:translateX(-115%) } 15%,80% { opacity:1 } 100% { opacity:0;transform:translateX(115%) } }
+
+.pereval .inquiry { --field-gray:var(--field); --rail-gray:var(--field-hover); --focus:#ff803c }
+.inquiry .step-nav span { background:#323438; color:#fff }
+.inquiry .step-nav li[aria-current] span { background:var(--small-orange); color:#fff }
+.inquiry .inquiry-fields,.inquiry .request-files,.inquiry .request-detail { background:var(--coal); color:#fff; }
+.inquiry .request-actions { background:var(--pine); }
+.inquiry .chassis-switch { width:100%; padding:0; background:transparent; gap:clamp(8px,.85vw,14px) }
+.inquiry .chassis-switch::before { display:none }
+.inquiry .chassis-switch span,.inquiry .option-rows span {
+  display:flex; align-items:center; justify-content:center;
+  min-height:clamp(49px,3.8vw,62px); padding:10px 12px; background:var(--field);
+  color:#fff; border-radius:5px; font-weight:700; cursor:pointer;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 11px),calc(100% - 11px) 100%,0 100%);
+  box-shadow:inset 0 1px 0 rgb(255 255 255 / 16%); transition:background-color .18s ease;
+}
+.inquiry .option-rows span::before,.inquiry .option-rows input:checked + span::before { content:none }
+.inquiry :is(.option-rows,.chassis-switch) label:hover span { background:var(--field-hover); color:#fff }
+.inquiry :is(.option-rows,.chassis-switch) input:checked + span { background:var(--small-orange); color:#fff }
+.inquiry :is(.option-rows,.chassis-switch) label:hover input:checked + span { background:var(--small-lit) }
+.inquiry .option-rows { gap:8px }
+.inquiry .input-label :is(input,textarea) { color:#fff; background:var(--field) }
+.inquiry .input-label :is(input,textarea)::placeholder { color:#fff; opacity:.72 }
+.inquiry .request-files { padding-bottom:clamp(145px,12vw,220px); min-height:clamp(350px,26vw,465px) }
+.inquiry .request-files .side-art { width:74%; height:clamp(146px,12.5vw,220px); object-position:bottom right; bottom:-1%; right:-1% }
+.inquiry .file-list button { color:white }
+.inquiry .contact-ok { align-items:flex-start }
+.inquiry .contact-ok input {
+  appearance:none; flex:none; margin:1px 0 0; width:20px; height:20px; border-radius:4px;
+  border:1px solid #87898b; background:var(--field); display:grid; place-items:center; cursor:pointer;
+}
+.inquiry .contact-ok input:checked { background:var(--small-orange); border-color:var(--small-orange) }
+.inquiry .contact-ok input:checked::after { content:''; width:9px; height:5px; border:solid white; border-width:0 0 2px 2px; transform:translateY(-1px) rotate(-45deg) }
+.inquiry .contact-ok input:focus-visible,.inquiry .attach input:focus-visible+label,.inquiry .input-label :is(input,textarea):focus-visible { outline:2px solid #ff803c; outline-offset:3px }
+.data-note { margin:5px 0 0 30px; font-size:14px; }
+.data-note summary { width:fit-content; cursor:pointer }
+.data-note p { margin:9px 0; max-width:64ch }
+.pereval :is(.action,.pick):focus-visible { box-shadow:inset 0 0 0 3px white,inset 0 0 0 5px #313337; }
+@media(prefers-reduced-motion:reduce) { .pereval :is(.action,.pick,.back,.attach label):hover::after { animation:none } }
+
+.inquiry :is(.chassis-switch,.option-rows) input:focus-visible + span { outline:none; box-shadow:inset 0 0 0 3px white; }.inquiry :is(.chassis-switch,.option-rows) label span { pointer-events:none; }

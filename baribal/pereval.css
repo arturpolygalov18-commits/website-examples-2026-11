@@ -1,0 +1,44 @@
+/* Refinements for the selected desktop composition. */
+.pereval { --edge:clamp(24px,2.1vw,38px); }
+.pereval h1,.pereval h2,.pereval h3 { letter-spacing:-.043em }
+.pereval .scene-copy h1 { letter-spacing:-.063em }
+.pereval nav a:hover,.pereval .tel:hover { color:#164e3b; text-decoration:none }
+.pereval .equipment { padding:clamp(48px,4.4vw,82px) 0 }
+.pereval .cards { gap:clamp(16px,1.3vw,24px) }
+.pereval .section-title h2 { font-size:clamp(43px,4.1vw,74px) }
+.pereval .card { padding:var(--edge) }
+.pereval .card p { font-size:clamp(16px,1.14vw,20px); line-height:1.43 }
+.pereval .card:nth-child(-n+3) { min-height:clamp(375px,29.3vw,520px) }
+.pereval .card:nth-child(-n+3) .card-copy { display:grid; grid-template-rows:auto minmax(3.2em,auto) auto; align-items:start; justify-items:start; gap:9px }
+.pereval .card:nth-child(-n+3) p { margin:0 }
+.pereval .base-note { align-self:center; font-size:15px }
+.pereval .pick { min-width:112px; min-height:40px }
+.pereval .pick[aria-pressed=true] { box-shadow:none; background:#126649; color:white }
+.pereval .pick[aria-pressed=true]:hover { background:#134b39 }
+.pereval .card-berth { background:linear-gradient(125deg,#113e30,#26674c) }
+.pereval .card-berth .art { width:92%; height:53%; object-position:right bottom; right:-2%; bottom:-1% }
+.pereval .card-awning .art { width:91%; height:51%; right:-1%; bottom:0 }
+.pereval .card-kitchen .art { width:86%; height:50%; right:-1%; bottom:0 }
+.pereval .card-heater .art,.pereval .card-chest .art { right:-1%; }
+.pereval .card-heater,.pereval .card-chest { min-height:clamp(240px,18vw,335px) }
+.pereval .order { padding:0; gap:0; overflow:hidden; background:#edf2ef; grid-template-columns:1.07fr 1fr; align-items:stretch }
+.pereval .order-intro { padding:clamp(32px,3vw,57px); position:relative; isolation:isolate; overflow:hidden; color:white; background:radial-gradient(at 85% 99%,#427963,#144335 72%); min-height:clamp(385px,29vw,515px); }
+.pereval .order-intro h2 { font-size:clamp(42px,4.15vw,75px); }
+.pereval .order-intro p { width:52%; max-width:32ch; margin-top:17px }
+.order-module { position:absolute; width:45%; height:66%; object-fit:contain; object-position:right bottom; right:1.5%; bottom:1.5%; z-index:-1; }
+.pereval .order form { padding:clamp(28px,3vw,55px); }
+.pereval .order input { border:0; border-radius:8px; background:#dce7e1; }
+.pereval .order input::placeholder { opacity:1 }
+.pereval .order h3 { margin:23px 0 0; font-size:20px; letter-spacing:-.02em }
+.pereval .order .base-line { margin:4px 0 8px; }
+.option-list { display:flex; flex-wrap:wrap; gap:7px; padding:0; margin:0; list-style:none }
+.option-list:not(:empty) { margin:12px 0 }
+.option-list button { display:flex; align-items:center; gap:9px; background:#cfe0d6; color:black; font-size:14px; padding:7px 12px; border-radius:8px; }
+.option-list button:hover { background:#bad3c5 }
+.edit-options { display:inline-flex; padding:4px 0; font-weight:700; color:#000 }
+.edit-options:hover { color:#134b39 }
+.form-end { display:flex; gap:17px; align-items:center; margin-top:22px }
+.pereval .form-end small { margin:0 }
+.pereval .form-end .action { background:#11503c }
+.pereval .form-end .action:hover { background:#101010 }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }

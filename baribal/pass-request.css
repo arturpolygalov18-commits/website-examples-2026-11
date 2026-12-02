@@ -1,0 +1,46 @@
+/* One clipped trailing corner, like the end of a stamped equipment plate. */
+.pereval { --ember:#fe4f16 }
+.pereval .action { clip-path:polygon(0 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%); border-radius:5px; padding-inline:23px 29px }
+.pereval .pick { clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%); border-radius:4px }
+.pereval :is(.price-switch,.advance,.hero-action) { background:var(--ember); color:#fff; font-weight:750; font-size:19px }
+.pereval :is(.price-switch,.advance,.hero-action):hover { background:#cc4012; color:#fff }
+.pereval :is(.action,.pick):focus-visible { outline:none; box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px #143d30 }
+.inquiry .step-nav { display:flex; gap:28px; width:auto }
+.inquiry .step-nav li,.inquiry .step-nav li[aria-current] { background:transparent; color:#000; gap:9px; justify-content:start }
+.inquiry .step-nav span,.inquiry .step-nav li[aria-current] span { padding:6px 8px; border-radius:5px; background:#dddfe1 }
+.inquiry .step-nav li[aria-current] span { background:var(--button-green); color:#fff }
+.inquiry-grid { grid-template-columns:minmax(0,1.9fr) minmax(0,1fr); align-items:stretch; gap:16px }
+.inquiry-fields,.request-files,.request-detail { background:var(--card-gray); border-radius:18px }
+.inquiry-fields { padding:clamp(26px,2.6vw,48px) }
+.request-side { display:grid; grid-template-rows:1fr auto; gap:16px }
+.request-files,.request-detail { isolation:isolate; overflow:hidden; position:relative; padding:clamp(24px,2.15vw,40px); min-height:285px }
+.request-side h3 { font-size:clamp(24px,2vw,35px); letter-spacing:-.04em }
+.request-side p { margin:9px 0; line-height:1.4 }
+.request-files { padding-bottom:108px }
+.request-files small,.request-total small { display:block; font-size:13px }
+.request-files small { margin-top:7px }
+.side-art { position:absolute; z-index:-1; width:52%; height:119px; right:-2%; bottom:-3%; object-fit:contain; object-position:right bottom }
+.request-detail .side-art { width:52%; height:43%; }
+.request-total { width:51%; padding-top:8px }
+.request-total strong { font-size:clamp(23px,2.1vw,39px); white-space:nowrap; line-height:1.1; }
+.request-actions { background:linear-gradient(115deg,#143d30,#20533f); color:white; padding:clamp(23px,2vw,36px); border-radius:16px }
+.request-actions .action-hint { margin:0 0 16px }
+.request-buttons { display:flex; align-items:center; gap:18px }
+.request-buttons .back { background:transparent; color:#fff; font-weight:650; padding:12px 4px; font-size:16px }
+.inquiry .chassis-switch { width:100% }
+.inquiry .extra-options { margin:18px 0!important }
+.inquiry .input-label:last-child { margin-bottom:0 }
+.inquiry .input-label textarea { min-height:104px }
+.inquiry .first-field { margin-top:0 }
+.channel legend { font-weight:650; margin-bottom:8px }
+.contact-ok { display:flex; align-items:center; gap:10px; font-size:15px; margin-top:22px }
+.contact-ok input { width:20px; height:20px; accent-color:var(--button-green) }
+.attach { position:relative; display:inline-block; margin-top:7px }
+.attach input { opacity:0; position:absolute; inset:0; width:100%; pointer-events:none }
+.attach label { display:inline-block; padding:10px 15px; border-radius:6px; background:#cdd0d3; font-weight:650; cursor:pointer }
+.attach input:focus-visible+label { outline:2px solid #11503c; outline-offset:3px }
+.file-list { padding:0; margin:9px 0 0; list-style:none }
+.file-list li { display:flex; align-items:center; gap:8px; font-size:14px; overflow-wrap:anywhere }
+.file-list button { background:transparent; font-size:20px; color:#000; padding:2px 6px }
+.request-side :is(.draft-status,.file-error):empty { display:none }
+.inquiry [hidden] { display:none }

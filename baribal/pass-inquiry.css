@@ -1,0 +1,74 @@
+.pereval { --card-gray:#e4e6e9; --button-green:#11503c; --hover-green:#143d30 }
+.pereval .card-heater,.pereval .price-switch,.pereval .back { background:var(--card-gray); color:black }
+.pereval .price-switch:hover,.pereval .back:hover { background:#d0d2d4; color:black }
+.pereval .card-awning .pick,.pereval .card-heater .pick,.pereval .next,.pereval .step-actions button:last-child { background:var(--button-green); color:white }
+.pereval .header-action:hover,.pereval .card-awning .pick:hover,.pereval .card-heater .pick:hover,.pereval .next:hover,.pereval .step-actions button:last-child:hover { background:var(--hover-green) }
+.price-note { margin:-4px 0 20px; font-size:15px }
+.price-note a { font-weight:700; margin-left:12px }
+.card-price { font-weight:700; font-size:clamp(16px,1.3vw,24px); white-space:nowrap; margin-left:12px }
+.card-actions { display:flex; align-items:center; flex-wrap:wrap; gap:4px }
+.step-nav { display:flex; gap:26px; padding:0; margin:0 0 18px; list-style:none; align-items:center }
+.step-nav li { font-size:16px; display:flex; align-items:center; gap:8px }
+.step-nav li[aria-current] { font-weight:700 }
+.step-nav span { font-size:13px; font-variant-numeric:tabular-nums; background:var(--card-gray); border-radius:7px; padding:4px 7px }
+.step-nav li[aria-current] span { background:var(--button-green); color:white }
+.inquiry-grid { display:grid; grid-template-columns:1fr 1.06fr; gap:clamp(16px,1.3vw,24px) }
+.inquiry-fields,.quote { padding:clamp(28px,2.7vw,50px); border-radius:19px }
+.inquiry-fields { background:var(--card-gray) }
+.inquiry fieldset { margin:0; padding:0; border:0; min-width:0 }
+.step-panel > legend,.quote h3 { line-height:1.15; font-weight:700; font-size:clamp(26px,2.25vw,40px); letter-spacing:-.04em; margin:0 0 18px }
+.extra-options { margin:25px 0 20px!important }
+.extra-options legend,.input-label { font-weight:650; font-size:17px }
+.input-label:not([hidden]) { display:grid; gap:8px; margin:16px 0 }
+.input-label input,.input-label textarea { width:100%; border:0; background:#d4d6d8; color:#000; padding:12px 15px; border-radius:9px; font:inherit; font-weight:400 }
+.input-label textarea { resize:vertical; min-height:65px }
+.input-label textarea:focus-visible { outline:3px solid #129f60; outline-offset:3px }
+.reply-note { margin:13px 0 0; max-width:42ch }
+.step-actions { display:flex; gap:10px; align-items:center }
+.step-panel > small,.quote small { display:block; margin-top:7px; font-size:13px }
+.quote { display:flex; flex-direction:column; position:relative; isolation:isolate; overflow:hidden; background:linear-gradient(115deg,#24272a,#44484b); color:white; min-height:370px }
+.quote h3 { margin-bottom:8px }
+.quote-base,.quote-items { max-width:88%; font-size:clamp(15px,1.2vw,20px) }
+.quote-base { font-weight:700 }
+.quote-art { position:absolute; width:55%; height:58%; bottom:0; right:-1%; object-fit:contain; object-position:right bottom; z-index:-1 }
+.quote-total { margin-top:auto; padding-top:36px; width:47% }
+.quote-total strong { display:block; font-size:clamp(28px,2.65vw,49px); letter-spacing:-.045em; line-height:1.2; white-space:nowrap }
+
+/* Baribal actions use a single, even corner radius at every size. */
+.pereval :is(.action,.pick) { border-radius:8px }
+.inquiry { --field-gray:#d4d6d8; --rail-gray:#c7c9cb; --focus:#17513c }
+.inquiry .step-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; width:clamp(380px,34vw,580px); margin-bottom:16px }
+.inquiry .step-nav li { justify-content:center; min-height:40px; background:var(--card-gray); border-radius:7px; color:#000 }
+.inquiry .step-nav li[aria-current] { background:var(--button-green); color:#fff }
+.inquiry .step-nav span,.inquiry .step-nav li[aria-current] span { padding:0; color:inherit; background:transparent }
+
+/* One shared sliding indicator for the two mutually exclusive answers. */
+.inquiry .chassis-switch {
+  position:relative; isolation:isolate; display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  width:min(100%,440px); background:var(--rail-gray); border-radius:8px; padding:4px;
+}
+.inquiry .chassis-switch::before {
+  content:''; position:absolute; z-index:-1; inset:4px auto 4px 4px; width:calc(50% - 4px);
+  border-radius:5px; background:var(--button-green); transition:transform .23s cubic-bezier(.2,.72,.24,1);
+}
+.inquiry .chassis-switch:has(label:nth-child(2) input:checked)::before { transform:translateX(100%) }
+.inquiry .chassis-switch span { display:grid; place-items:center; min-height:42px; padding:8px 12px; color:#000; background:transparent; border-radius:5px }
+.inquiry .chassis-switch input:checked + span { background:transparent; color:#fff }
+.inquiry .chassis-switch input:focus-visible + span,
+.inquiry .option-rows input:focus-visible + span { outline:2px solid var(--focus); outline-offset:3px }
+
+.inquiry .option-rows { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:10px }
+.inquiry .option-rows label { position:relative; display:block; min-height:0 }
+.inquiry .option-rows input {
+  position:absolute; inset:0; z-index:1; width:100%; height:100%; opacity:0;
+}
+.inquiry .option-rows span {
+  display:flex; align-items:center; gap:9px; height:100%; min-height:44px; padding:9px 13px;
+  background:var(--field-gray); color:#000; border-radius:7px; font-size:clamp(14px,1.05vw,18px);
+}
+.inquiry .option-rows span::before { content:'+'; width:1em; flex:none; text-align:center }
+.inquiry .option-rows label:hover span { background:var(--rail-gray) }
+.inquiry .option-rows input:checked + span { background:var(--button-green); color:#fff }
+.inquiry .option-rows input:checked + span::before { content:'✓' }
+.inquiry .back { background:var(--field-gray) }
+@media(prefers-reduced-motion:reduce) { .inquiry .chassis-switch::before { transition:none } }
