@@ -1,0 +1,94 @@
+@import url("base.css");
+
+:root {
+  --pad: 32px;
+  --canvas: 1440px;
+}
+body { width: var(--canvas); }
+.masthead, main { margin-inline: var(--pad); }
+.masthead {
+  height: 85px;
+  padding-inline: 0;
+  color: var(--ink);
+  background: var(--white);
+}
+.masthead a:hover { color: var(--accent); }
+.scene {
+  height: 632px;
+  border-radius: 20px;
+}
+.scene-photo { object-position: center 61%; }
+.scene::after {
+  background: linear-gradient(0deg, #191919ed 0%, #19191986 26%, #19191900 61%);
+}
+.scene-copy { inset: auto 34px 33px; }
+.scene-copy h1 { font-size: 68px; }
+.scene-copy p { margin-top: 15px; }
+.scene-copy .scene-action {
+  gap: 14px;
+  min-height: 53px;
+  padding: 5px 6px 5px 17px;
+  border-radius: 28px;
+}
+.scene-action span {
+  width: 41px;
+  height: 41px;
+  display: grid;
+  place-items: center;
+  font: 23px/1 "Segoe UI", sans-serif;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--accent);
+}
+.selection {
+  grid-template-columns: minmax(0, 1fr) 401px;
+  gap: 25px;
+  margin-inline: 0;
+  padding: 65px 0 75px;
+  align-items: end;
+}
+.selection h2 { font-size: 57px; }
+.project-photos {
+  grid-template-columns: 1.14fr 1fr;
+  gap: 11px;
+  margin-block: 22px 18px;
+}
+.project-photos img {
+  height: 338px;
+  object-position: 54% center;
+  border-radius: 16px;
+}
+.project-photos figcaption { margin-top: 8px; font-size: 14px; }
+.selection-guide {
+  padding: 27px 26px 26px;
+  border-radius: 18px;
+  background: var(--gray);
+}
+.selection-guide h3 {
+  max-width: 290px;
+  margin: 0 0 20px;
+  font-size: 32px;
+  line-height: 1.03;
+  letter-spacing: -.05em;
+}
+.guide-links {
+  display: grid;
+  gap: 8px;
+}
+.guide-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 6px 10px 6px 7px;
+  border-radius: 10px;
+}
+.guide-link:hover { background: #e3e3e1; }
+.guide-link img { width: 61px; height: 55px; object-fit: contain; }
+.guide-link strong { display: block; font-size: 17px; font-weight: 640; }
+.guide-link small { display: block; margin-top: 3px; color: #555; font-size: 13px; }
+.selection-guide > .button { margin-top: 20px; }
+
+@media (max-width: 1439px) {
+  /* Fit the same fixed desktop canvas into narrower laptop windows. */
+  body { zoom: calc(100vw / 1440px); }
+}
