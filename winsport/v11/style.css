@@ -1,0 +1,27 @@
+@import url('../v10/style.css');
+@import url('light.css');
+
+.showcase-page { background: #fff; }
+.top { color: var(--black); background: #f1f3f6; }
+.top nav a:hover, .tel:hover { color: var(--blue); }
+.top :focus-visible { outline-color: var(--blue); }
+.showcase { padding-bottom: 0; }
+.showcase-main { background: linear-gradient(122deg,#f5f6f8,#e8ebf0); }
+.showcase-entry { background: #edf0f4; color: var(--black); }
+.showcase-hall, .showcase-goal { background: #e7ecf4; }
+.showcase-hall:focus-visible, .showcase-goal:focus-visible { outline-color: var(--blue); }
+.showcase-entry:hover, .category:hover, .action.secondary:hover { filter: brightness(.96); }
+.venues { margin-top: 0; padding-top: 64px; }
+.showcase-page .venues::before { display: none; }
+.venue, .wide, .category { background: #eef0f3; color: var(--black); }
+.muted-card, .category-gray { background: #f5f6f8; }
+.accent-card, .category-blue { background: linear-gradient(120deg,#f1f4f8,#e5ebf5); }
+.venue .secondary, .wide .secondary { background: #e0e5ec; }
+.accent-card .primary { color: #fff; }
+.hero :focus-visible, .venue:not(.muted-card) :focus-visible, .accent-card :focus-visible { outline-color: var(--blue); }
+.product-body { color: var(--black); background: #f1f3f6; }
+.product-body :focus-visible { outline-color: var(--blue); }
+.catalog-nav a[aria-current='page'] { color: var(--blue); }
+.footer { background: #eef0f3; color: var(--black); }
+.footer a:hover { color: var(--blue); }
+.footer :focus-visible { outline-color: var(--blue); }

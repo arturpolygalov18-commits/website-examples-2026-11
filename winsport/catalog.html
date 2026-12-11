@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог спортивного оборудования WINSPORT</title>
+  <meta name="description" content="Каталог спортивного оборудования WINSPORT. Фотографии, размеры и способы установки.">
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css?v=light-surface">
+  <script src="v5/catalog-data.js" defer></script>
+  <script src="v11/catalog.js" defer></script>
+</head>
+<body>
+  <div class="frame">
+    <header class="top">
+      <a class="brand" href="./" aria-label="WINSPORT, главная"><img src="assets/logo.jpg" width="93" height="51" alt="WINSPORT"></a>
+      <nav aria-label="Основное меню"><a href="./">Главная</a><a href="catalog.html" aria-current="page">Каталог</a><a href="https://sportmon.ru/projects/proekty/">Проекты</a></nav>
+      <a class="tel" href="tel:+78122519870">+7 (812) 251-98-70</a>
+    </header>
+
+    <main class="catalog-page">
+      <nav class="crumb" aria-label="Путь к странице"><a href="./">Главная</a><span aria-hidden="true">/</span><a id="catalog-crumb" href="catalog.html" aria-current="page">Каталог</a><span id="current-crumb" aria-current="page" hidden></span></nav>
+      <div id="catalog-overview">
+        <div class="catalog-intro"><h1>Каталог оборудования</h1><p>В разделах — модели, размеры и способы установки.</p></div>
+        <nav class="category-grid" aria-label="Направления каталога">
+          <a class="category category-large category-graphite" href="catalog.html?category=volleyball"><strong>Волейбол</strong><span>Стойки для сеток</span><img src="assets/v8-hall.webp" alt="" width="240" height="150"></a>
+          <a class="category category-large category-gray" href="catalog.html?category=basketball"><strong>Баскетбол</strong><span>Уличные и мобильные стойки</span><img src="assets/v8-outdoor.webp" alt="" width="220" height="178"></a>
+          <a class="category category-large category-blue" href="catalog.html?category=football"><strong>Мини-футбол<br>и гандбол</strong><span>Ворота для игр</span><img src="assets/v8-multi.webp" alt="" width="240" height="150"></a>
+          <a class="category category-blue" href="catalog.html?category=gymnastics"><strong>Гимнастика</strong><img src="assets/v4-gymnastics.webp" alt="" width="174" height="105"></a>
+          <a class="category category-gray" href="catalog.html?category=workout"><strong>Воркаут</strong><img src="assets/v4-workout.webp" alt="" width="174" height="105"></a>
+          <a class="category category-blue" href="catalog.html?category=outdoor"><strong>Уличные<br>тренажёры</strong><img src="assets/v4-trainers.webp" alt="" width="174" height="105"></a>
+          <a class="category category-graphite" href="catalog.html?category=hockey"><strong>Хоккей</strong><img src="assets/v4-hockey.webp" alt="" width="174" height="105"></a>
+          <a class="category category-gray" href="catalog.html?category=surface"><strong>Спортивные<br>покрытия</strong><img src="assets/v4-surface.webp" alt="" width="174" height="105"></a>
+        </nav>
+        <div class="catalog-actions actions"><a class="action primary" href="catalog.html?view=all">Смотреть все 16 моделей</a><a class="action secondary" href="https://sportmon.ru/product/">Полный каталог производителя</a></div>
+      </div>
+
+      <div id="results" hidden>
+        <div class="listing-heading"><h1 id="catalog-title">Модели оборудования</h1><p id="model-count"></p></div>
+        <nav class="catalog-nav" aria-label="Направления каталога">
+          <a href="catalog.html">Все категории</a><a href="catalog.html?category=volleyball">Волейбол</a><a href="catalog.html?category=basketball">Баскетбол</a><a href="catalog.html?category=football">Мини-футбол и гандбол</a><a href="catalog.html?category=gymnastics">Гимнастика</a><a href="catalog.html?category=workout">Воркаут</a><a href="catalog.html?category=outdoor">Тренажёры</a><a href="catalog.html?category=hockey">Хоккей</a><a href="catalog.html?category=surface">Покрытия</a>
+        </nav>
+        <div class="product-grid" id="product-results"></div>
+        <div class="empty" id="empty" hidden><h2>По этому запросу ничего не нашлось</h2><p>Попробуйте другое название или артикул.</p><a class="action primary" href="catalog.html?view=all">Показать все модели</a></div>
+        <div class="catalog-actions actions"><a class="action secondary" id="source-category" href="https://sportmon.ru/product/">Весь раздел у производителя</a><a class="action primary" href="mailto:info.sportmon@gmail.com?subject=Подбор%20оборудования%20WINSPORT&amp;body=Здравствуйте!%0A%0AТип%20объекта%3A%20%0AРазмеры%20площадки%3A%20%0AВиды%20спорта%3A%20">Написать о площадке</a></div>
+      </div>
+      <section id="model-detail" class="model-detail" aria-labelledby="model-detail-title" hidden>
+        <div class="model-detail-grid">
+          <figure class="model-detail-photo"><img width="584" height="418" alt=""></figure>
+          <div class="model-detail-copy">
+            <a class="model-detail-category" href="catalog.html"></a>
+            <h1 id="model-detail-title"></h1>
+            <p class="model-detail-code" id="model-detail-code"></p>
+            <dl class="model-detail-specs" id="model-detail-specs"></dl>
+            <div class="model-detail-actions">
+              <a class="action primary" id="model-source" href="https://sportmon.ru/product/">На сайте производителя</a>
+              <a class="action secondary" id="model-back" href="catalog.html">К моделям категории</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="empty" id="model-missing" hidden>
+        <h1>Модель не найдена</h1>
+        <p>Откройте каталог, чтобы выбрать другую модель.</p>
+        <a class="action primary" href="catalog.html">Открыть каталог</a>
+      </section>
+      <noscript><p>Каталог моделей доступен на <a href="https://sportmon.ru/product/">сайте WINSPORT</a>.</p></noscript>
+    </main>
+    <footer class="footer"><strong>WINSPORT</strong><a href="https://sportmon.ru/">Сайт производителя</a><a href="mailto:info.sportmon@gmail.com">info.sportmon@gmail.com</a></footer>
+  </div>
+
+  <template id="product-template">
+    <article class="product">
+      <a class="product-photo" tabindex="-1" aria-hidden="true"><img width="272" height="272" loading="lazy" alt=""></a>
+      <div class="product-body">
+        <p class="product-code"></p><h3></h3>
+        <dl class="product-specs"></dl>
+        <a class="action primary product-link">Открыть модель</a>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
